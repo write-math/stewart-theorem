@@ -19,9 +19,7 @@ $$
 Ta thấy góc ACD trong tam giác ADC cũng chính là góc ACB trong tam giác lớn ABC nên ta có 
 
 $$
-d^2 
-= 
-b^2 + n^2 + n \cdot \frac{(c^2 - (b^2 + a^2))}{a} 
+d^2  = b^2 + n^2 + n \cdot \frac{(c^2 - (b^2 + a^2))}{a} 
 $$
 
 Từ đây ta suy ra: 
